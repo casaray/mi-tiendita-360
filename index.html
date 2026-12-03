@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="MI TIENDITA 360: ventas, inventario y caja. Funciona sin internet.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>MI TIENDITA 360</title>
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <section id="gate" class="gate">
+    <div class="gate-card">
+      <div class="brand-mark">🛒</div>
+      <p class="eyebrow">CONTROL SENCILLO PARA TU NEGOCIO</p>
+      <h1>MI TIENDITA <span>360</span></h1>
+      <p class="muted">Ventas, inventario y caja. Trabaja incluso sin internet.</p>
+      <div id="gate-content"></div>
+      <p class="tiny muted center">Versión inicial gratuita · Los datos se guardan en este dispositivo</p>
+    </div>
+  </section>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">🛒</span><div><strong>MI TIENDITA 360</strong><small id="store-label">Mi negocio</small></div></div>
+      <div class="top-actions"><span id="connection" class="connection"><i></i> Sin conexión requerida</span><button class="avatar" id="user-menu" title="Usuario">U</button></div>
+    </header>
+    <main id="main" class="main">
+      <section id="view-dashboard" class="view"></section>
+      <section id="view-sales" class="view hidden"></section>
+      <section id="view-products" class="view hidden"></section>
+      <section id="view-cash" class="view hidden"></section>
+      <section id="view-reports" class="view hidden"></section>
+      <section id="view-settings" class="view hidden"></section>
+    </main>
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <button data-view="dashboard" class="nav-item active"><span>⌂</span><small>Inicio</small></button>
+      <button data-view="sales" class="nav-item"><span>＋</span><small>Vender</small></button>
+      <button data-view="products" class="nav-item"><span>▤</span><small>Productos</small></button>
+      <button data-view="cash" class="nav-item"><span>▣</span><small>Caja</small></button>
+      <button data-view="reports" class="nav-item owner-only"><span>▥</span><small>Reportes</small></button>
+      <button data-view="settings" class="nav-item owner-only"><span>⚙</span><small>Ajustes</small></button>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>
